@@ -2,18 +2,18 @@ DISCLAIMER: All following stuff is the result about a trial and error process, r
 
 @TODO: TO MOVE IN OTHER PAGE ON GRAFANA
 
-== Understanding Grafana:
+## Understanding Grafana:
 Grafana frontend is developed using React and Typescript
 Grafana plugins instead can be developed using javascript and/or typescript using angular. I don't think that angular is mandatory, but a lot of datasource are developed using Angular framework.
 
-== Grafana Datasource
+## Grafana Datasource
 Grafana Datasource is a specialized plugin, matched on Grafana Core as a Feature.
 It has a main flow and main components.
 It can be developed using typescript and/or javascript and it use Angular.
 In this project we used typescript as language.
 It can be developed using as a node project, 
 
-=== Grafana Development Prerequisite:
+### Grafana Development Prerequisite: ===
  * You can code in javascript/typescript HTML, CSS.
  * You can setup, manage a node project using npm tools
  * You can solve dependency conflict, missing library using nmp
@@ -26,14 +26,14 @@ It can be developed using as a node project,
 
 Grunt for javascript and Webpack for typescript, are actually the main stream tools used to develop grafana plugins/datasources.
 
-== Grafana Typescript Datasource:
+## Grafana Typescript Datasource:
 
 Grafana Datasource has a main flow and main components and some behaviours that must be know before you decide to  develop of a datasource.
 There is currently no complete documentation. The only documentation that we can found is code.
 Code, is not documented, but there are some github projects that works and grafana core code is open source, so you can understand how ti works from that.
 What We have understand:
 
-==== Folder/Project Structure
+### Folder/Project Structure
 
 Using a typescript project as skelethon folder structure is following:
 
@@ -58,7 +58,7 @@ Important things about directory and files:
  * src is the directory that will contains grafana datasource code
  * dist is the target folder that could be tested in grafana ( see how to install a grafana plugin on grafana official documentation @TODO: ADD a link )
 
-=== Npm Management : Package.json
+### Npm Management : Package.json
 The configuration that work is following ( WARNING version are importants!!! ):
 ```json
 {
@@ -100,19 +100,19 @@ The configuration that work is following ( WARNING version are importants!!! ):
 }
 ```
 
-=== Npm Command CLI :
+### Npm Command CLI :
 
 To execute scripts:
  * BUILD: ```bash npm run-script build```
  * DEV-MODE: ```bash npm run-script dev```
  * WATCH: ```bash npm run-script watch```
 
-=== Webpack configuration : webpack.config.json
+### Webpack configuration : webpack.config.json
 
 This configuration will bundle and produce a compatible grafana plugin build.
 It used on a development environment.
 
-```json
+```javascript
 const path = require('path');
 const webpack = require('webpack');
 const CopyWebpackPlugin = require('copy-webpack-plugin');
@@ -194,7 +194,7 @@ module.exports = {
 
 To produce a optimized version it use the webpack.config.prod.js
 
-```json
+```javascript
 const baseWebpackConfig = require('./webpack.config');
 const ngAnnotatePlugin = require('ng-annotate-webpack-plugin');
 const UglifyJSPlugin = require('uglifyjs-webpack-plugin');
@@ -213,7 +213,7 @@ module.exports = conf;
 ```
 
 
-=== Grafana Datasource Source code:
+### Grafana Datasource Source code:
 
 It should placed inside src directory
 
