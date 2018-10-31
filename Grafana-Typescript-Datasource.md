@@ -226,6 +226,14 @@ Main files:
 
 
 
+@todo : 
+ * add the deferred fact: all standard method must return a defferred
+ * add the grafana request template
+ * add the grafana response template for each request
+ * add the grafana flow : method => request => expected response
+ * add the datarquest fact: backend object is developed to manage HTTP REST API
+
+
 Reference used : 
 
 
