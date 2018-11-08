@@ -11,7 +11,7 @@ It can be developed using typescript and/or javascript and it use Angular.
 In this project we used typescript as language.
 It can be developed using as a node project, 
 
-### Grafana Development Prerequisite: ===
+### Grafana Development Prerequisite:
  * You can code in javascript/typescript HTML, CSS.
  * You can setup, manage a node project using npm tools
  * You can solve dependency conflict, missing library using nmp
@@ -226,4 +226,4 @@ Main files:
  * css and images: directories that contains css and images
 
 Now, that your settings and base concept about grafana datasource plugin are explained you can read how to develop it
-[Grafana Datasource Architecure](wiki/Grafana-Typescript-Datasource-Architecture)
+[Grafana Datasource Architecure](Grafana-Typescript-Datasource-Architecture)
