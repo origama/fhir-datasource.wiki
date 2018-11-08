@@ -1,7 +1,5 @@
 DISCLAIMER: All following stuff is the result about a trial and error process, reverse code engineering on already developed datasource from others repositories and from grafana source code.
 
-@TODO: TO MOVE IN OTHER PAGE ON GRAFANA
-
 ## Understanding Grafana:
 Grafana frontend is developed using React and Typescript
 Grafana plugins instead can be developed using javascript and/or typescript using angular. I don't think that angular is mandatory, but a lot of datasource are developed using Angular framework.
@@ -28,14 +26,18 @@ Grunt for javascript and Webpack for typescript, are actually the main stream to
 
 ## Grafana Typescript Datasource:
 
-Grafana Datasource has a main flow and main components and some behaviours that must be know before you decide to  develop of a datasource.
-There is currently no complete documentation. The only documentation that we can found is code.
-Code, is not documented, but there are some github projects that works and grafana core code is open source, so you can understand how ti works from that.
-What We have understand:
+Grafana Datasource has a main flow and main components and some behaviours that must be know before you decide to  develop a datasource plugin.
+There are some github projects that works and grafana core code is open source, so you can understand how ti works from that.
 
-### Folder/Project Structure
+A Grafana datasource plugin is: 
+- a node/npm project ( it is not mandatory, but, you must produce something that must be bundled ... so ... )
+- a structured grafana plugin project that has some rules
 
-Using a typescript project as skelethon folder structure is following:
+So you must implement a node/npm project following a grafana plugin project structure
+
+### Node/npm project
+
+Using a typescript project as skeleton folder structure is following:
 
 ```
 ├── package.json
@@ -212,8 +214,7 @@ conf.plugins.push(
 module.exports = conf;
 ```
 
-
-### Grafana Datasource Source code:
+### Grafana Datasource Plugin Project:
 
 It should placed inside src directory
 
@@ -224,19 +225,5 @@ Main files:
  * partial: suggested directory that contains all html file that are used to display our metric configuration
  * css and images: directories that contains css and images
 
-
-
-@todo : 
- * add the deferred fact: all standard method must return a defferred
- * add the grafana request template
- * add the grafana response template for each request
- * add the grafana flow : method => request => expected response
- * add the datarquest fact: backend object is developed to manage HTTP REST API
-
-
-Reference used : 
-
-
-
-
-
+Now, that your settings and base concept about grafana datasource plugin are explained you can read how to develop it
+[Grafana Datasource Architecure](wiki/Grafana-Typescript-Datasource-Architecture)
