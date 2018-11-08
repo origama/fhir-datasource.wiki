@@ -46,10 +46,10 @@ all *Ctr Object must have a templateUrl member that link the controller to the r
 Datasource interface ( Bridge Object ) is the main object that store and share data between our components.
 It has some method that must implemented:
  - constructor(instanceSettings, $q, backendSrv, templateSrv)
- - query(options) : Defer/promise A+
- - testDatasource() : Defer/promise A+
- - getTagKeys(options) : Defer/promise A+
- - getTagValues(options) : Defer/promise A+
+ - query(options) : promise A+
+ - testDatasource() : promise A+
+ - getTagKeys(options) : promise A+
+ - getTagValues(options) : promise A+
 
 ## Costructor
 it is invoked by definition panels ( when you create a datasource ). All member are stored by grafana using the costructor.
