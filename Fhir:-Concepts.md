@@ -8,7 +8,8 @@
  - 
 
  - Conformance retrieve all supported resources and definitions
- - history retrieve all data sorted by update ( GET _history )
+ - history retrieve all data sorted by update ( GET _history ) : A history of all changes: updates and
+deletions, ordered by newest first
  - history/resourceType retrieve all data per resource (BINGO!)
 
 @TODO: Grafana needs timeseries, data sorted by data. So history endpoint is the beginning!
