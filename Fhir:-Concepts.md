@@ -18,7 +18,13 @@ deletions, ordered by newest first
 
 if _count has the value 0, this shall be treated the same as _summary=count: the server resturns a bundle that reports the total number of resources that match in Bundle.total, but with no entries, and no prev/next/last links. Note that the Bundle.total only include the total number of matching resources. It does not count extra resources such as OperationOutcome or included resources that may also be returned.
 
+TIP : 
 
+fhir.history
+
+fhir.typeHistory
+
+fhir.resourceHistory
 
 
 # Resources:
@@ -31,7 +37,4 @@ if _count has the value 0, this shall be treated the same as _summary=count: the
  - https://stackoverflow.com/questions/46831237/is-there-an-easy-way-to-generate-sample-fhir-resources
  - http://hl7.org/fhir/search.html#count
  - https://github.com/FHIR/fhir.js
-fhir.history
-fhir.typeHistory
-fhir.resourceHistory
- - 
+ - https://www.slideshare.net/ewoutkramer/hl7-fhir-for-developers
