@@ -1,3 +1,10 @@
+@todo : 
+ * add the grafana request template
+ * add the grafana response template for each request
+ * add the grafana flow : method => request => expected response
+ * add the datarequest fact: backend object is developed to manage HTTP REST API
+ * add more detail on each method
+
 Grafana interact with our Datasource by following object:
  - Datasource
  - QueryCtrl
